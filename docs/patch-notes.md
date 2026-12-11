@@ -33,3 +33,4 @@
 - patch 23 — kestrel pixel — neon runner
 - patch 24 — kestrel pixel — neon runner
 - patch 25 — kestrel pixel — neon runner
+- patch 26 — kestrel pixel — neon runner
