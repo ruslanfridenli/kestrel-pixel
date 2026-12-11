@@ -59,3 +59,4 @@
 - patch 49 — kestrel pixel — neon runner
 - patch 50 — kestrel pixel — neon runner
 - patch 51 — kestrel pixel — neon runner
+- patch 52 — kestrel pixel — neon runner
