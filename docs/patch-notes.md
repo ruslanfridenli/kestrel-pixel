@@ -76,3 +76,4 @@
 - patch 3 — kestrel pixel — neon runner
 - patch 4 — kestrel pixel — neon runner
 - patch 5 — kestrel pixel — neon runner
+- patch 6 — kestrel pixel — neon runner
